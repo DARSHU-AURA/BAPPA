@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ganpati Bappa Morya | 2026</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#050b1c;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(3,8,25,.75);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+    border-bottom:1px solid rgba(255,215,100,.15);
+}
+
+.logo{
+    color:#ffd45c;
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:14px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd45c;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+    background:
+    radial-gradient(circle at center,#183d78 0%,#07152f 45%,#020611 100%);
+}
+
+.stars{
+    position:absolute;
+    inset:0;
+    background-image:
+    radial-gradient(#fff 1px,transparent 1px),
+    radial-gradient(#ffd45c 1px,transparent 1px);
+    background-size:70px 70px,120px 120px;
+    opacity:.4;
+    animation:stars 18s linear infinite;
+}
+
+@keyframes stars{
+    from{transform:translateY(0)}
+    to{transform:translateY(100px)}
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.om{
+    font-size:90px;
+    color:#ffd45c;
+    text-shadow:
+    0 0 15px #ffd45c,
+    0 0 40px #ff9800;
+    animation:pulse 2s infinite alternate;
+}
+
+@keyframes pulse{
+    to{transform:scale(1.08)}
+}
+
+.hero h1{
+    font-size:55px;
+    letter-spacing:5px;
+    color:#ffd45c;
+    text-shadow:0 0 25px #ff9d00;
+}
+
+.hero p{
+    margin-top:12px;
+    font-size:19px;
+    letter-spacing:4px;
+}
+
+/* ================= MODAK ================= */
+
+.modak{
+    width:180px;
+    height:160px;
+    margin:40px auto 25px;
+    position:relative;
+    cursor:pointer;
+    transition:.4s;
+    filter:drop-shadow(0 0 25px #ffb300);
+}
+
+.modak:hover{
+    transform:scale(1.15) rotate(3deg);
+}
+
+.modak-body{
+    position:absolute;
+    bottom:0;
+    left:15px;
+    width:150px;
+    height:130px;
+    background:linear-gradient(135deg,#fff3a6,#e5a52c);
+    clip-path:polygon(
+        50% 0%,
+        62% 14%,
+        72% 8%,
+        78% 23%,
+        88% 18%,
+        91% 36%,
+        100% 43%,
+        90% 70%,
+        80% 88%,
+        65% 98%,
+        35% 98%,
+        20% 88%,
+        10% 70%,
+        0% 43%,
+        9% 36%,
+        12% 18%,
+        22% 23%,
+        28% 8%,
+        38% 14%
+    );
+}
+
+.modak::after{
+    content:"🍯";
+    position:absolute;
+    left:69px;
+    top:70px;
+    font-size:38px;
+}
+
+.main-btn{
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    background:linear-gradient(90deg,#ffad00,#ffe17a);
+    color:#301700;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 0 25px #ffae00;
+    transition:.3s;
+}
+
+.main-btn:hover{
+    transform:scale(1.08);
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+    min-height:100vh;
+    padding:110px 8%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.section-title{
+    color:#ffd45c;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.section-subtitle{
+    color:#ccc;
+    max-width:700px;
+    line-height:1.7;
+}
+
+/* ================= WELCOME ================= */
+
+.welcome{
+    background:
+    radial-gradient(circle at top,#153b70,#060c20 65%);
+}
+
+.diyas{
+    display:flex;
+    gap:50px;
+    margin:50px 0;
+}
+
+.diya{
+    font-size:65px;
+    animation:diyaGlow 1.5s infinite alternate;
+}
+
+@keyframes diyaGlow{
+    from{filter:drop-shadow(0 0 5px #ff9d00)}
+    to{filter:drop-shadow(0 0 30px #ffd45c)}
+}
+
+/* ================= MODAK SECTION ================= */
+
+.modak-section{
+    background:#071126;
+}
+
+.modak-grid{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin:45px 0;
+}
+
+.mini-card{
+    width:190px;
+    padding:30px 20px;
+    border-radius:20px;
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,215,100,.2);
+    transition:.4s;
+}
+
+.mini-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 30px rgba(255,190,50,.3);
+}
+
+.mini-modak{
+    font-size:70px;
+}
+
+.counter{
+    margin-top:25px;
+    font-size:25px;
+    color:#ffd45c;
+}
+
+/* ================= AARTI ================= */
+
+.aarti{
+    background:
+    radial-gradient(circle,#152e59,#050b1b 65%);
+}
+
+.aarti-card{
+    max-width:750px;
+    padding:45px;
+    margin-top:35px;
+    border-radius:25px;
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,215,100,.25);
+    box-shadow:0 0 40px rgba(255,180,0,.1);
+}
+
+.aarti-card p{
+    line-height:2;
+    color:#ffe9a5;
+    font-size:18px;
+}
+
+/* ================= COUNTDOWN ================= */
+
+.countdown{
+    background:#030817;
+}
+
+.timer{
+    display:flex;
+    gap:20px;
+    margin-top:50px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.time-box{
+    width:130px;
+    height:130px;
+    border-radius:20px;
+    background:linear-gradient(145deg,#101f40,#071126);
+    border:1px solid #80631e;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    box-shadow:0 0 25px rgba(255,190,50,.12);
+}
+
+.time-box span{
+    font-size:40px;
+    color:#ffd45c;
+    font-weight:bold;
+}
+
+.time-box small{
+    margin-top:7px;
+    color:#bbb;
+}
+
+/* ================= PRAYER ================= */
+
+.prayer{
+    background:
+    radial-gradient(circle at center,#102d58,#040914 70%);
+}
+
+textarea{
+    width:min(700px,90vw);
+    height:160px;
+    margin-top:35px;
+    padding:20px;
+    border-radius:20px;
+    border:1px solid #80631e;
+    outline:none;
+    resize:none;
+    background:#071126;
+    color:white;
+    font-size:17px;
+}
+
+textarea:focus{
+    box-shadow:0 0 25px rgba(255,200,80,.25);
+}
+
+#prayerOutput{
+    margin-top:30px;
+    max-width:700px;
+    color:#ffd45c;
+    font-size:20px;
+    line-height:1.6;
+}
+
+/* ================= END ================= */
+
+.end{
+    min-height:80vh;
+    background:
+    radial-gradient(circle,#244f8b,#030713 70%);
+}
+
+.end h2{
+    font-size:60px;
+    color:#ffd45c;
+    text-shadow:0 0 30px #ff9800;
+}
+
+.end p{
+    margin-top:20px;
+    font-size:20px;
+    color:#ddd;
+}
+
+/* ================= FLOWERS ================= */
+
+.flower{
+    position:fixed;
+    top:-50px;
+    z-index:2000;
+    pointer-events:none;
+    font-size:30px;
+    animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:700px){
+
+    nav{
+        padding:15px;
+    }
+
+    nav div:last-child{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .om{
+        font-size:65px;
+    }
+
+    .section-title{
+        font-size:32px;
+    }
+
+    .end h2{
+        font-size:40px;
+    }
+
+    .diyas{
+        gap:20px;
+    }
+
+    .diya{
+        font-size:45px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">🐘 BAPPA 2026</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#welcome">Welcome</a>
+        <a href="#modak">Modak</a>
+        <a href="#aarti">Aarti</a>
+        <a href="#prayer">Prayer</a>
+    </div>
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<div class="hero" id="home">
+
+    <div class="stars"></div>
+
+    <div class="hero-content">
+
+        <div class="om">ॐ</div>
+
+        <h1>GANPATI BAPPA</h1>
+
+        <p>MORYA! 🙏</p>
+
+        <div class="modak" onclick="celebrate()">
+            <div class="modak-body"></div>
+        </div>
+
+        <button class="main-btn" onclick="celebrate()">
+            🍯 CLICK THE MODAK
+        </button>
+
+        <p style="margin-top:25px;color:#ffd45c;">
+            14 SEPTEMBER 2026
+        </p>
+
+    </div>
+</div>
+
+
+<!-- ================= WELCOME ================= -->
+
+<section class="welcome" id="welcome">
+
+    <h2 class="section-title">
+        🪔 WELCOME HOME, BAPPA
+    </h2>
+
+    <p class="section-subtitle">
+        The wait is over. The divine energy of Lord Ganesha
+        fills our hearts with happiness, wisdom and positivity.
+    </p>
+
+    <div class="diyas">
+        <div class="diya">🪔</div>
+        <div class="diya">🪔</div>
+        <div class="diya">🪔</div>
+        <div class="diya">🪔</div>
+    </div>
+
+    <button class="main-btn" onclick="celebrate()">
+        🌺 WELCOME BAPPA
+    </button>
+
+</section>
+
+
+<!-- ================= MODAK ================= -->
+
+<section class="modak-section" id="modak">
+
+    <h2 class="section-title">
+        🍯 BAPPA'S MODAK CORNER
+    </h2>
+
+    <p class="section-subtitle">
+        Modak is one of Lord Ganesha's favourite offerings.
+        Give Bappa some love! ❤️
+    </p>
+
+    <div class="modak-grid">
+
+        <div class="mini-card">
+            <div class="mini-modak">🍯</div>
+            <h3>Sweet Modak</h3>
+            <p>Pure happiness!</p>
+        </div>
+
+        <div class="mini-card">
+            <div class="mini-modak">🥟</div>
+            <h3>Traditional</h3>
+            <p>Bappa's favourite!</p>
+        </div>
+
+        <div class="mini-card">
+            <div class="mini-modak">🍡</div>
+            <h3>Special Modak</h3>
+            <p>Made with love.</p>
+        </div>
+
+    </div>
+
+    <button class="main-btn" onclick="giveModak()">
+        🍯 GIVE BAPPA A MODAK
+    </button>
+
+    <div class="counter">
+        Modaks offered: <span id="count">0</span>
+    </div>
+
+</section>
+
+
+<!-- ================= AARTI ================= -->
+
+<section class="aarti" id="aarti">
+
+    <h2 class="section-title">
+        🪔 BAPPA KI AARTI
+    </h2>
+
+    <div class="aarti-card">
+
+        <p>
+            सुखकर्ता दुखहर्ता वार्ता विघ्नाची<br>
+            नुरवी पुरवी प्रेम कृपा जयाची<br>
+            सर्वांगी सुंदर उटी शेंदुराची<br>
+            कंठी झळके माळ मुक्ताफळांची
+        </p>
+
+        <br>
+
+        <p>
+            जय देव जय देव<br>
+            जय मंगलमूर्ती 🙏
+        </p>
+
+        <br>
+
+        <button class="main-btn" onclick="aartiAlert()">
+            🔔 START AARTI
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COUNTDOWN ================= -->
+
+<section class="countdown">
+
+    <h2 class="section-title">
+        ⏳ BAPPA ARRIVES IN...
+    </h2>
+
+    <p class="section-subtitle">
+        Get ready to welcome Ganpati Bappa!
+    </p>
+
+    <div class="timer">
+
+        <div class="time-box">
+            <span id="days">00</span>
+            <small>DAYS</small>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">00</span>
+            <small>HOURS</small>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">00</span>
+            <small>MINUTES</small>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">00</span>
+            <small>SECONDS</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRAYER ================= -->
+
+<section class="prayer" id="prayer">
+
+    <h2 class="section-title">
+        ❤️ A MESSAGE FOR BAPPA
+    </h2>
+
+    <p class="section-subtitle">
+        Write something from your heart for Lord Ganesha.
+    </p>
+
+    <textarea id="prayerText"
+    placeholder="Dear Bappa, ..."></textarea>
+
+    <button class="main-btn" onclick="sendPrayer()">
+        🙏 SEND MY PRAYER
+    </button>
+
+    <div id="prayerOutput"></div>
+
+</section>
+
+
+<!-- ================= END ================= -->
+
+<section class="end">
+
+    <div style="font-size:100px;">🐘</div>
+
+    <h2>
+        GANPATI BAPPA<br>
+        MORYA!
+    </h2>
+
+    <p>
+        ❤️ Until we meet again, Bappa ❤️
+    </p>
+
+    <p style="color:#ffd45c;margin-top:35px;">
+        14 • 09 • 2026
+    </p>
+
+</section>
+
+
+<script>
+
+/* ================= CELEBRATION ================= */
+
+function celebrate(){
+
+    const flowers = [
+        "🌺","🌸","🌼","🪷","🌻",
+        "✨","🎉","❤️","🪔"
+    ];
+
+    for(let i=0;i<100;i++){
+
+        const flower = document.createElement("div");
+
+        flower.className="flower";
+
+        flower.innerHTML =
+        flowers[Math.floor(Math.random()*flowers.length)];
+
+        flower.style.left =
+        Math.random()*100+"vw";
+
+        flower.style.animationDuration =
+        (2+Math.random()*4)+"s";
+
+        flower.style.animationDelay =
+        Math.random()*1.5+"s";
+
+        document.body.appendChild(flower);
+
+        setTimeout(()=>{
+            flower.remove();
+        },6000);
+    }
+
+    alert("🐘 GANPATI BAPPA MORYA! 🙏");
+}
+
+
+/* ================= MODAK COUNTER ================= */
+
+let modakCount=0;
+
+function giveModak(){
+
+    modakCount++;
+
+    document.getElementById("count").innerText =
+    modakCount;
+
+    celebrate();
+}
+
+
+/* ================= AARTI ================= */
+
+function aartiAlert(){
+
+    alert(
+        "🔔 AARTI STARTED!\n\n" +
+        "🙏 Ganpati Bappa Morya!\n" +
+        "🪔 Jai Mangalmurti!"
+    );
+}
+
+
+/* ================= PRAYER ================= */
+
+function sendPrayer(){
+
+    const text =
+    document.getElementById("prayerText").value.trim();
+
+    const output =
+    document.getElementById("prayerOutput");
+
+    if(text===""){
+
+        output.innerText =
+        "🙏 Pehle Bappa ke liye kuch likhiye ❤️";
+
+        return;
+    }
+
+    output.innerHTML =
+    "🙏 Bappa ne aapki prayer sun li! ❤️<br><br>" +
+    "“" + text + "”";
+
+    celebrate();
+}
+
+
+/* ================= COUNTDOWN ================= */
+
+function countdown(){
+
+    const target =
+    new Date("September 14, 2026 00:00:00").getTime();
+
+    const now =
+    new Date().getTime();
+
+    const difference =
+    target-now;
+
+    if(difference<=0){
+
+        document.getElementById("days").innerText="00";
+        document.getElementById("hours").innerText="00";
+        document.getElementById("minutes").innerText="00";
+        document.getElementById("seconds").innerText="00";
+
+        return;
+    }
+
+    const days =
+    Math.floor(difference/(1000*60*60*24));
+
+    const hours =
+    Math.floor(
+        (difference%(1000*60*60*24))/
+        (1000*60*60)
+    );
+
+    const minutes =
+    Math.floor(
+        (difference%(1000*60*60))/
+        (1000*60)
+    );
+
+    const seconds =
+    Math.floor(
+        (difference%(1000*60))/
+        1000
+    );
+
+    document.getElementById("days").innerText =
+    String(days).padStart(2,"0");
+
+    document.getElementById("hours").innerText =
+    String(hours).padStart(2,"0");
+
+    document.getElementById("minutes").innerText =
+    String(minutes).padStart(2,"0");
+
+    document.getElementById("seconds").innerText =
+    String(seconds).padStart(2,"0");
+}
+
+countdown();
+
+setInterval(countdown,1000);
+
+</script>
+
+</body>
+</html>
